@@ -1,0 +1,10 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple vanilla HTML/CSS/JS task manager with localStorage persistence.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

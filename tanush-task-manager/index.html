@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Task Manager</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1 class="app__title">Task Manager</h1>
+
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input
+        id="task-input"
+        class="task-form__input"
+        type="text"
+        name="task"
+        placeholder="What needs to be done?"
+        aria-label="New task text"
+      />
+      <button id="add-task-btn" class="task-form__button" type="submit">
+        Add Task
+      </button>
+    </form>
+
+    <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+    <p id="empty-state" class="empty-state">No tasks yet. Add one above!</p>
+
+    <section id="run-instructions" class="run-instructions">
+      <h2 class="run-instructions__title">Running this app locally</h2>
+      <p class="run-instructions__text">
+        This is a static, dependency-free app (plain HTML, CSS, and JavaScript). To run it on your machine:
+      </p>
+      <ol class="run-instructions__list">
+        <li>Download or clone this project folder to your computer.</li>
+        <li>
+          Open <code>index.html</code> directly in a web browser (double-click the file, or drag it into a browser
+          window), <strong>or</strong> serve the folder with a simple local server, e.g.
+          <code>python3 -m http.server 8000</code> or <code>npx serve .</code>, then visit
+          <code>http://localhost:8000</code>.
+        </li>
+        <li>No build step or installation is required to use the app.</li>
+        <li>
+          To run the automated tests instead, install Node.js, then from the project folder run
+          <code>npm test</code> (this executes <code>node --test</code>).
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

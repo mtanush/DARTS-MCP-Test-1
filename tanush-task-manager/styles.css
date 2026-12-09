@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fb 0%, #e9eef6 100%);
+  color: #1f2430;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(20, 30, 60, 0.08);
+  padding: 28px 24px 32px;
+}
+
+.app__title {
+  margin: 0 0 20px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  color: #272f45;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form__input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d7dce5;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.task-form__input:focus {
+  border-color: #5b8def;
+  box-shadow: 0 0 0 3px rgba(91, 141, 239, 0.18);
+}
+
+.task-form__button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #5b8def;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.task-form__button:hover {
+  background: #4777d6;
+}
+
+.task-form__button:active {
+  transform: scale(0.97);
+}
+
+.task-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #e4e8f0;
+  border-radius: 10px;
+  background: #fbfcfe;
+}
+
+.task-item__checkbox {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  cursor: pointer;
+  accent-color: #5b8def;
+}
+
+.task-item__label {
+  flex: 1;
+  font-size: 1rem;
+  word-break: break-word;
+  color: #1f2430;
+  transition: color 0.15s ease;
+}
+
+.task-item__label--completed {
+  text-decoration: line-through;
+  color: #9aa2b1;
+  opacity: 0.75;
+}
+
+.task-item__delete {
+  flex-shrink: 0;
+  border: none;
+  background: #fdeceb;
+  color: #d6473f;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.task-item__delete:hover {
+  background: #f9d6d3;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9aa2b1;
+  margin-top: 18px;
+  font-size: 0.95rem;
+}
+
+.empty-state--hidden {
+  display: none;
+}
+
+.run-instructions {
+  margin-top: 28px;
+  padding: 16px 18px;
+  border: 1px solid #e4e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #41475a;
+  font-size: 0.9rem;
+}
+
+.run-instructions__title {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #272f45;
+}
+
+.run-instructions__text {
+  margin: 0 0 10px;
+  line-height: 1.5;
+}
+
+.run-instructions__list {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.run-instructions__list code {
+  background: #eef1f6;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 22px 16px 26px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form__button {
+    width: 100%;
+  }
+
+  .run-instructions {
+    padding: 14px 14px;
+    font-size: 0.85rem;
+  }
+}

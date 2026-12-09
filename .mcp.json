@@ -1,0 +1,15 @@
+{
+	"mcpServers": {
+		"DARTS MCP Test": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"D:/Project-DARTS-Core/darts-cloud/dist/mcp/stdio.js"
+			],
+			"env": {
+				"DARTS_URL": "http://127.0.0.1:10200",
+				"DARTS_API_KEY": "dk_zeKQF3Dnx3CI27hGOvYzr4OUZsognucNax2DiU9F5_Q"
+			}
+		}
+	}
+}
